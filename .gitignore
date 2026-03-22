@@ -1,0 +1,10 @@
+node_modules/
+.env
+.DS_Store
+database.db
+database.db-journal
+whatsapp-auth/
+.wwebjs_auth/
+.wwebjs_cache/
+.local-browser/
+.local-chromium/

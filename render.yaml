@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: notificado-app
+    env: docker
+    plan: free
+    dockerContext: .
+    dockerfilePath: Dockerfile
+    healthCheckPath: /api/status
+    envVars:
+      - key: MONGODB_URI
+        sync: false
